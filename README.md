@@ -2,6 +2,8 @@
 
 A Python desktop app that lets you play Sudoku or watch the computer solve it one move at a time. The goal is to place the digits **1 to 9** exactly once in each row, column and 3×3 box.
 
+![SudokuAI desktop app](preview.png)
+
 ## Try it on your computer
 
 You need Git, Python and a desktop display. The commands below use Python 3.12 on macOS or Linux.
@@ -11,7 +13,7 @@ git clone https://github.com/kesava-bobbili/SudokuAI.git
 cd SudokuAI
 python3.12 -m venv .venv
 source .venv/bin/activate
-python -m pip install pygame
+python -m pip install -r requirements.txt
 python main.py
 ```
 
